@@ -1,0 +1,104 @@
+@use '../../../styles/variables' as *;
+
+.section {
+  background: #ffffff;
+  overflow: hidden;
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 55rem;
+    height: 55rem;
+    border-radius: $radius-full;
+    background: radial-gradient(ellipse at center, rgba(255, 174, 200, 0.18) 0%, transparent 70%);
+    pointer-events: none;
+  }
+}
+
+.inner {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 15.125rem 16.25rem 7.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.75rem;
+  position: relative;
+
+  @media (max-width: 1400px) {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  @media (max-width: #{$bp-lg}) {
+    padding: 8rem 1.5rem 4rem;
+    gap: 2.5rem;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
+}
+
+.heading {
+  font-family: $font-sans, sans-serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: $leading-hero;
+  letter-spacing: $tracking-hero;
+  background: $gradient-heading;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  max-width: 72.625rem;
+
+  @media (max-width: #{$bp-lg}) {
+    font-size: 2.5rem;
+  }
+}
+
+.subtitle {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  color: $color-text-secondary;
+  max-width: 52.875rem;
+
+  @media (max-width: #{$bp-lg}) {
+    font-size: $font-size-base;
+  }
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem 2rem;
+  border-radius: $radius-full;
+  background: $gradient-primary;
+  box-shadow: $shadow-primary;
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  color: #ffffff;
+  text-decoration: none;
+  white-space: nowrap;
+
+  @media (max-width: #{$bp-lg}) {
+    font-size: $font-size-base;
+    padding: 1rem 1.5rem;
+  }
+}

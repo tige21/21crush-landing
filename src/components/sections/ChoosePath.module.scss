@@ -1,0 +1,172 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+  background: #ffffff;
+  padding: $spacing-section 0;
+}
+
+.inner {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 $spacing-section;
+
+  @media (max-width: 1400px) {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  @media (max-width: #{$bp-lg}) {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+.cards {
+  display: flex;
+  gap: 1.25rem;
+  height: 32.5rem;
+
+  @media (max-width: #{$bp-lg}) {
+    flex-direction: column;
+    height: auto;
+  }
+}
+
+.card {
+  position: relative;
+  flex: 1;
+  border-radius: $radius-2xl;
+  padding: 3.75rem;
+  overflow: hidden;
+
+  @media (max-width: #{$bp-lg}) {
+    padding: 2.5rem;
+    min-height: 20rem;
+  }
+}
+
+.cardPink {
+  background:
+    radial-gradient(ellipse at 100% 98%, rgba(241, 141, 173, 0.4) 0%, transparent 60%),
+    #f9fafb;
+}
+
+.cardPurple {
+  background:
+    radial-gradient(ellipse at 0% 98%, rgba(146, 141, 241, 0.4) 0%, transparent 60%),
+    #f9fafb;
+}
+
+.cardBody {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 3.75rem;
+}
+
+.textGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.title {
+  font-family: $font-sans, sans-serif;
+  font-size: 2.25rem;
+  font-weight: 500;
+  line-height: 1.333;
+  letter-spacing: -0.0675rem;
+  color: $color-text;
+  white-space: nowrap;
+}
+
+.desc {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  color: $color-text-secondary;
+  max-width: 26.5rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20rem;
+  padding: 1.25rem 2rem;
+  border-radius: $radius-pill;
+  font-family: $font-display, $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  text-decoration: none;
+  color: #ffffff;
+  transition: opacity $transition-fast;
+
+  &:hover {
+    opacity: 0.88;
+  }
+}
+
+.btnPink {
+  background: $gradient-primary;
+  box-shadow: $shadow-primary;
+}
+
+.btnPurple {
+  background: linear-gradient(to right, #9f9cfc, #7d6df2);
+  box-shadow: 0px 0px 34px 0px rgba(5, 12, 241, 0.2);
+}
+
+.rocketLg,
+.rocketMd,
+.rocketSm {
+  position: absolute;
+  pointer-events: none;
+}
+
+.rocketLg {
+  right: 15.5rem;
+  top: 11.625rem;
+  transform: rotate(4deg);
+}
+
+.rocketMd {
+  right: 24rem;
+  top: 20.25rem;
+  transform: rotate(-15deg);
+}
+
+.rocketSm {
+  right: 12.5rem;
+  top: 25rem;
+  transform: rotate(15deg);
+}
+
+.twitch1,
+.twitch2,
+.twitch3 {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+.twitch1 {
+  right: 15rem;
+  bottom: 4rem;
+}
+
+.twitch2 {
+  right: 7.5rem;
+  top: 10rem;
+}
+
+.twitch3 {
+  right: 9.5rem;
+  bottom: 1.5rem;
+}

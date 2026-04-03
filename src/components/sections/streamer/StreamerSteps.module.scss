@@ -1,0 +1,109 @@
+@use '../../../styles/variables' as *;
+
+.section {
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.inner {
+  max-width: 1920px;
+  margin: 0 auto;
+  position: relative;
+  height: 79rem;
+
+  @media (max-width: #{$bp-lg}) {
+    height: auto;
+  }
+}
+
+.connector {
+  position: absolute;
+  left: 30.5%;
+  top: calc(5.75rem - 0.1875rem);
+  width: 42.55%;
+  pointer-events: none;
+
+  @media (max-width: #{$bp-lg}) {
+    display: none;
+  }
+}
+
+.connectorSvg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  display: block;
+}
+
+.stepsContainer {
+  position: absolute;
+  left: 18.85%;
+  top: 5.75rem;
+  width: 72.5%;
+  height: 69.125rem;
+
+  @media (max-width: #{$bp-lg}) {
+    position: static;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 3rem 1.5rem;
+    height: auto;
+  }
+}
+
+.step {
+  --fill: 0;
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.25rem 2rem 1.25rem 1.25rem;
+  background: #ffffff;
+  border: 1px solid #c3c5cb;
+  border-radius: $radius-full;
+  white-space: nowrap;
+
+  @media (max-width: #{$bp-lg}) {
+    position: static;
+    white-space: normal;
+  }
+}
+
+.stepPrimary {
+  border-color: #7f71f3;
+}
+
+.stepFilled .iconWrap:not(.iconWrapPrimary) img {
+  filter: brightness(0) invert(1);
+}
+
+.iconWrap {
+  flex-shrink: 0;
+  width: 3.4375rem;
+  height: 3.4375rem;
+  border-radius: $radius-full;
+  background: color-mix(in srgb, #9d9afc calc(var(--fill) * 100%), #ffffff);
+  box-shadow: 0 0 15px rgba(195, 197, 203, calc(0.44 * (1 - var(--fill))));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    transition: none;
+  }
+}
+
+.iconWrapPrimary {
+  background: #9d9afc;
+  box-shadow: 0 0 16px 0 #9d9afc;
+}
+
+.stepLabel {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-2xl;
+  font-weight: 500;
+  line-height: 1.333;
+  letter-spacing: -0.48px;
+  color: $color-text;
+}

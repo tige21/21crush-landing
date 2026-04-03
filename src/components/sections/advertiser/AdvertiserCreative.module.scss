@@ -1,0 +1,99 @@
+@use '../../../styles/variables' as *;
+
+.section {
+  background: #ffffff;
+}
+
+.inner {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: $spacing-section 16.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.75rem;
+
+  @media (max-width: 1400px) {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  @media (max-width: #{$bp-lg}) {
+    padding: 4rem 1.5rem;
+    gap: 2.5rem;
+  }
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
+}
+
+.heading {
+  font-family: $font-sans, sans-serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: $leading-hero;
+  letter-spacing: $tracking-hero;
+  background: $gradient-heading;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  max-width: 57rem;
+
+  @media (max-width: #{$bp-lg}) {
+    font-size: 2.5rem;
+  }
+}
+
+.subtitle {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  color: $color-text-secondary;
+  max-width: 58rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 1.25rem;
+  width: 100%;
+  max-width: 87.5rem;
+
+  @media (max-width: 1200px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @media (max-width: #{$bp-md}) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: #525662;
+  border-radius: $radius-2xl;
+  padding: 2rem 2.5rem;
+  min-height: 20.9375rem;
+  display: flex;
+  flex-direction: column;
+
+  @media (max-width: #{$bp-lg}) {
+    min-height: 12rem;
+  }
+}
+
+.cardTitle {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-2xl;
+  font-weight: 500;
+  line-height: 1.333;
+  letter-spacing: -0.48px;
+  color: #ffffff;
+}

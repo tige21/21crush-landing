@@ -1,0 +1,61 @@
+@use '../variables' as *;
+
+@mixin respond-to($bp) {
+  @if $bp == sm {
+    @media (min-width: #{$bp-sm}) { @content; }
+  } @else if $bp == md {
+    @media (min-width: #{$bp-md}) { @content; }
+  } @else if $bp == lg {
+    @media (min-width: #{$bp-lg}) { @content; }
+  } @else if $bp == xl {
+    @media (min-width: #{$bp-xl}) { @content; }
+  } @else if $bp == 2xl {
+    @media (min-width: #{$bp-2xl}) { @content; }
+  }
+}
+
+@mixin container {
+  width: 100%;
+  max-width: $container-max-width;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: $container-padding;
+  padding-right: $container-padding;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@mixin gradient-text($gradient: $gradient-text) {
+  background: $gradient;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+@mixin section-padding {
+  padding-top: $spacing-section;
+  padding-bottom: $spacing-section;
+}

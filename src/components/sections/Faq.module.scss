@@ -1,0 +1,131 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.section {
+  background: #ffffff;
+  padding: $spacing-section 0;
+}
+
+.inner {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 0 $spacing-section;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5rem;
+
+  @media (max-width: 1400px) {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  @media (max-width: #{$bp-lg}) {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    gap: 3rem;
+  }
+}
+
+.heading {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-7xl;
+  font-weight: 700;
+  line-height: $leading-hero;
+  letter-spacing: $tracking-hero;
+  background: $gradient-heading;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  text-align: center;
+  max-width: 57rem;
+
+  @media (max-width: #{$bp-lg}) {
+    font-size: $font-size-5xl;
+  }
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: $container-max-width;
+}
+
+.item {
+  background: #fbfbfb;
+  border-radius: $radius-2xl;
+  overflow: hidden;
+}
+
+.trigger {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.5rem 2.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.question {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-2xl;
+  font-weight: 500;
+  line-height: 1.333;
+  letter-spacing: -0.03rem;
+  color: $color-text;
+}
+
+.plusIcon {
+  position: relative;
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  background: #ffffff;
+  border-radius: $radius-full;
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.line {
+  position: absolute;
+  background: $color-text;
+  border-radius: 2px;
+  transition: transform $transition-fast, opacity $transition-fast;
+
+  &:first-child {
+    width: 0.875rem;
+    height: 1.5px;
+  }
+
+  &:last-child {
+    width: 1.5px;
+    height: 0.875rem;
+  }
+}
+
+.plusIconOpen .line:last-child {
+  transform: rotate(90deg);
+  opacity: 0;
+}
+
+.answer {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  color: $color-text-secondary;
+  padding: 0 2.5rem 1.5rem;
+}

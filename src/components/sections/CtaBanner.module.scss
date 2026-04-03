@@ -1,0 +1,56 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.banner {
+  position: relative;
+  width: 100%;
+  border-radius: $radius-2xl;
+  overflow: hidden;
+  @include flex-center;
+  padding: 7.5rem 2.5rem;
+}
+
+.pink {
+  background: linear-gradient(135deg, #{$color-pink-light} 0%, #{$color-pink-mid} 50%, #{$color-pink-deep} 100%);
+}
+
+.purple {
+  background: #{$gradient-purple};
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  max-width: 900px;
+  text-align: center;
+}
+
+.heading {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-4xl;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: $tracking-tight;
+  color: #ffffff;
+
+  @media (max-width: #{$bp-md}) {
+    font-size: $font-size-3xl;
+  }
+}
+
+.btn {
+  background: #ffffff;
+  border: none;
+}
+
+.btn_pink {
+  @include gradient-text($gradient-text);
+}
+
+.btn_purple {
+  color: #{$color-purple-light};
+  -webkit-text-fill-color: #{$color-purple-light};
+  box-shadow: #{$shadow-purple};
+}

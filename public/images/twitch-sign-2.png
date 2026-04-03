@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 148.028 163.69" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="twitch-sign-logo 2" filter="url(#filter0_d_0_176)">
+<path id="Vector" d="M127.827 77.1854L106.311 98.5481H84.7797L65.9457 117.248V98.5481H41.7327V18.408H127.827V77.1854Z" fill="var(--fill-0, white)"/>
+<path id="Vector_2" d="M135.151 4.7218C138.707 4.72192 141.589 7.60446 141.589 11.1603V81.0968C141.589 82.8121 140.905 84.4564 139.688 85.6652L94.8021 130.245C92.631 132.402 89.6952 133.612 86.6351 133.612H69.8812L49.7035 153.646C45.6406 157.68 38.7279 154.802 38.7279 149.076V133.627H14.5951C10.0907 133.627 6.43884 129.975 6.43884 125.471V36.2325C6.43884 34.2881 7.21527 32.4238 8.59509 31.0538L32.9808 6.84094C34.3478 5.48377 36.1962 4.7219 38.1224 4.7218H135.151ZM44.7377 95.5431H64.2289C66.8364 95.5432 68.9503 97.6572 68.9506 100.265V110.03L80.1517 98.9083C82.3228 96.7528 85.2584 95.5431 88.3178 95.5431H104.188C104.754 95.5431 105.298 95.3191 105.7 94.92L124.822 75.9347V21.4132H44.7377V95.5431Z" fill="var(--fill-0, #B083F5)" stroke="var(--stroke-0, white)" stroke-width="6.00964"/>
+<path id="Vector_3" d="M100.916 38.8251C100.916 37.8768 101.685 37.108 102.634 37.108H109.957C110.906 37.108 111.674 37.8768 111.674 38.8251V67.45C111.674 68.3983 110.906 69.1671 109.957 69.1671H102.634C101.685 69.1671 100.916 68.3983 100.916 67.45V38.8251ZM71.3245 38.8251C71.3245 37.8768 72.0933 37.108 73.0416 37.108H80.3655C81.3137 37.108 82.0825 37.8768 82.0825 38.8251V67.45C82.0825 68.3983 81.3137 69.1671 80.3655 69.1671H73.0416C72.0933 69.1671 71.3245 68.3983 71.3245 67.45V38.8251Z" fill="var(--fill-0, #B083F5)"/>
+</g>
+<defs>
+<filter id="filter0_d_0_176" x="-2.38419e-07" y="1.19209e-07" width="148.028" height="163.69" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1.71704"/>
+<feGaussianBlur stdDeviation="1.71704"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_176"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_176" result="shape"/>
+</filter>
+</defs>
+</svg>

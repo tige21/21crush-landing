@@ -1,0 +1,139 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.about {
+  background-color: $color-bg;
+  @include section-padding;
+}
+
+.inner {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding-left: 16.25rem;
+  padding-right: 16.25rem;
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+
+  @media (max-width: 1400px) {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  @media (max-width: #{$bp-lg}) {
+    flex-direction: column;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+.left {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.heading {
+  font-family: $font-sans, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.05rem;
+  color: $color-text;
+  max-width: 35.125rem;
+}
+
+.accent {
+  background: linear-gradient(90deg, #2b2d32 0%, #f18dad 32.692%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.subtext {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-2xl;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.03rem;
+  color: $color-text;
+  max-width: 27.5rem;
+}
+
+.subtextAccent {
+  background: linear-gradient(90deg, #2b2d32 0%, #f18dad 32.692%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  overflow: hidden;
+
+  @media (max-width: #{$bp-lg}) {
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+.imageGrid {
+  position: relative;
+  width: 46.0625rem;
+  height: 30.4375rem;
+  flex-shrink: 0;
+
+  @media (max-width: #{$bp-xl}) {
+    width: 32rem;
+    height: 22rem;
+    scale: 0.85;
+    transform-origin: right center;
+  }
+
+  @media (max-width: #{$bp-lg}) {
+    scale: 0.65;
+    transform-origin: center top;
+  }
+}
+
+.img18 {
+  position: absolute;
+  left: 3.5rem;
+  top: 4.625rem;
+  width: 37.5rem;
+  height: 21.25rem;
+  border-radius: 1rem;
+  box-shadow: $shadow-card;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.img19 {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 27.625rem;
+  height: 26.5rem;
+  border-radius: 1rem;
+  box-shadow: $shadow-card;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.img20 {
+  position: absolute;
+  left: 16.875rem;
+  top: 13.9375rem;
+  width: 29.1875rem;
+  height: 16.5rem;
+  border-radius: 1rem;
+  box-shadow: $shadow-card;
+  z-index: 3;
+  overflow: hidden;
+}

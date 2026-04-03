@@ -1,0 +1,77 @@
+@use '../../../styles/variables' as *;
+
+.section {
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.inner {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 15.125rem 16.25rem 7.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.75rem;
+  text-align: center;
+
+  @media (max-width: 1400px) {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  @media (max-width: #{$bp-lg}) {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 8rem;
+  }
+}
+
+.heading {
+  font-family: $font-sans, sans-serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1.111;
+  letter-spacing: $tracking-hero;
+  background: $gradient-heading;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+
+  @media (max-width: #{$bp-lg}) {
+    font-size: 2.75rem;
+  }
+}
+
+.subtext {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  color: $color-text-secondary;
+  max-width: 58.125rem;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem 2rem;
+  border-radius: $radius-full;
+  background: linear-gradient(to right, #9f9cfc, #7d6df2);
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  color: #ffffff;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity $transition-base;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}

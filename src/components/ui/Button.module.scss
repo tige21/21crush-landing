@@ -1,0 +1,50 @@
+@use '../../styles/variables' as *;
+@use '../../styles/mixins' as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: $radius-pill;
+  font-family: $font-display, $font-sans, sans-serif;
+  font-weight: 600;
+  letter-spacing: $tracking-tight;
+  cursor: pointer;
+  border: none;
+  transition: opacity $transition-fast, transform $transition-fast;
+  white-space: nowrap;
+  text-decoration: none;
+
+  &:hover {
+    opacity: 0.88;
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+.sizeLg {
+  font-size: $font-size-xl;
+  line-height: 1.4;
+  padding: 1.25rem 2rem;
+  min-width: 18.75rem;
+}
+
+.sizeSm {
+  font-size: $font-size-base;
+  line-height: 1.75;
+  padding: 0.625rem 1.375rem;
+}
+
+.primary {
+  background: $gradient-primary;
+  color: #ffffff;
+  box-shadow: $shadow-primary;
+}
+
+.outline {
+  background: transparent;
+  border: 1px solid $color-pink-light;
+  @include gradient-text($gradient-text);
+}

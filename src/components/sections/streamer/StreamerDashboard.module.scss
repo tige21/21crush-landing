@@ -1,0 +1,380 @@
+@use '../../../styles/variables' as *;
+
+.section {
+  background: #ffffff;
+}
+
+.inner {
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: $spacing-section 16.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+
+  @media (max-width: 1400px) {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  @media (max-width: #{$bp-lg}) {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    gap: 3rem;
+  }
+}
+
+.dashHeading {
+  font-family: $font-sans, sans-serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1.111;
+  letter-spacing: $tracking-hero;
+  text-align: center;
+  background: $gradient-heading;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+
+  @media (max-width: #{$bp-lg}) {
+    font-size: 2.5rem;
+  }
+}
+
+.dashCard {
+  border-radius: $radius-2xl;
+  border: 1px solid #e9e9ec;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 0 40px rgba(113, 118, 132, 0.08);
+}
+
+.dashMock {
+  display: flex;
+  min-height: 34rem;
+}
+
+.dashSidebar {
+  flex-shrink: 0;
+  width: 16.25rem;
+  background: #ffffff;
+  border-right: 1px solid #f0f0f3;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.dashLogo {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-lg;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(to right, $color-pink-light, $color-pink-mid);
+  border-radius: $radius-md;
+  padding: 0.625rem 1rem;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.dashNav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.dashNavItem {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-sm;
+  font-weight: 400;
+  color: #717684;
+  padding: 0.5rem 0.75rem;
+  border-radius: $radius-md;
+  cursor: default;
+}
+
+.dashNavActive {
+  color: $color-pink-deep;
+  background: rgba(255, 174, 200, 0.1);
+}
+
+.dashContent {
+  flex: 1;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border-right: 1px solid #f0f0f3;
+}
+
+.dashHeader {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f0f0f3;
+}
+
+.dashAvatar {
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: $radius-full;
+  background: #e9e9ec;
+  flex-shrink: 0;
+}
+
+.dashUser {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.dashUsername {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-lg;
+  font-weight: 600;
+  color: $color-text;
+}
+
+.dashRes {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xs;
+  color: $color-text-secondary;
+}
+
+.dashDate {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-sm;
+  color: $color-text-secondary;
+  margin-left: auto;
+}
+
+.dashPreview {
+  flex: 1;
+  min-height: 16rem;
+  border-radius: $radius-lg;
+  background: rgba(47, 47, 47, 0.12);
+  border: 1px solid #e9e9ec;
+}
+
+.dashUrl {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-sm;
+}
+
+.dashUrlLabel {
+  color: $color-text-secondary;
+}
+
+.dashUrlActive {
+  color: $color-pink-deep;
+  font-size: $font-size-xs;
+  background: rgba(255, 174, 200, 0.15);
+  padding: 0.125rem 0.5rem;
+  border-radius: $radius-full;
+}
+
+.dashSettings {
+  flex-shrink: 0;
+  width: 23.75rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.dashSettingsTitle {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-base;
+  font-weight: 600;
+  color: $color-text;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #f0f0f3;
+}
+
+.dashBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.625rem 0;
+  border-bottom: 1px solid #f0f0f3;
+  gap: 1rem;
+}
+
+.dashBannerName {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-sm;
+  font-weight: 500;
+  color: $color-text;
+}
+
+.dashBannerModes {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.dashMode {
+  font-family: $font-sans, sans-serif;
+  font-size: 0.6875rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: $radius-full;
+  background: $color-pink-light;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.dashModeInactive {
+  font-family: $font-sans, sans-serif;
+  font-size: 0.6875rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: $radius-full;
+  background: #f0f0f3;
+  color: $color-text-secondary;
+  font-weight: 500;
+}
+
+.featuresRow {
+  display: flex;
+  gap: 1.25rem;
+  align-items: flex-start;
+
+  @media (max-width: #{$bp-lg}) {
+    flex-direction: column;
+  }
+}
+
+.featureItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.featureTitle {
+  font-family: $font-sans, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: $tracking-hero;
+  background: $gradient-heading;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.featureDesc {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  color: $color-text-secondary;
+}
+
+.formatsSection {
+  display: flex;
+  flex-direction: column;
+  gap: 3.75rem;
+}
+
+.formatsSectionHead {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  align-items: center;
+  text-align: center;
+}
+
+.formatsHeading {
+  font-family: $font-sans, sans-serif;
+  font-size: 4.5rem;
+  font-weight: 700;
+  line-height: 1.111;
+  letter-spacing: $tracking-hero;
+  background: $gradient-heading;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+
+  @media (max-width: #{$bp-lg}) {
+    font-size: 2.5rem;
+  }
+}
+
+.formatsSubtext {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  color: $color-text-secondary;
+}
+
+.formatsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.formatsRow {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.formatCard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem 2.5rem;
+  background: #ffffff;
+  border-radius: $radius-2xl;
+  box-shadow: 0 0 22px rgba(113, 118, 132, 0.05);
+  min-height: 17.5rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.formatCardFeatured {
+  background: #bcb9fe;
+}
+
+.formatTexts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.formatTitle {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-2xl;
+  font-weight: 500;
+  line-height: 1.333;
+  letter-spacing: -0.48px;
+  color: $color-text;
+
+  .formatCardFeatured & {
+    color: #ffffff;
+  }
+}
+
+.formatDesc {
+  font-family: $font-sans, sans-serif;
+  font-size: $font-size-xl;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: $tracking-tight;
+  color: $color-text-secondary;
+
+  .formatCardFeatured & {
+    color: rgba(253, 253, 253, 0.9);
+  }
+}
